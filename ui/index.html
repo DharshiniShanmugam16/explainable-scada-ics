@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Industrial Control System Anomaly Detection</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">Industrial Control System</p>
+          <h1>Industrial Control System Anomaly Detection</h1>
+        </div>
+        <button id="refreshBtn" class="primary-btn">Refresh report</button>
+      </header>
+
+      <main class="content">
+        <section class="status-card">
+          <div>
+            <p class="label">Project status</p>
+            <h2 id="pipelineName">Loading project report...</h2>
+          </div>
+          <span id="statusPill" class="status-pill neutral">Loading</span>
+        </section>
+
+        <section class="summary-grid">
+          <div class="summary-card">
+            <p class="summary-label">Model</p>
+            <h3 id="modelName">-</h3>
+          </div>
+          <div class="summary-card">
+            <p class="summary-label">Dataset rows</p>
+            <h3 id="datasetRows">-</h3>
+          </div>
+          <div class="summary-card">
+            <p class="summary-label">Windows</p>
+            <h3 id="windowCount">-</h3>
+          </div>
+          <div class="summary-card">
+            <p class="summary-label">Threshold</p>
+            <h3 id="thresholdValue">-</h3>
+          </div>
+        </section>
+
+        <section class="metrics-panel">
+          <div class="panel-header">
+            <h3>Training summary</h3>
+          </div>
+          <div class="metrics-grid" id="trainingMetricsGrid"></div>
+        </section>
+
+        <section class="metrics-panel">
+          <div class="panel-header">
+            <h3>Evaluation summary</h3>
+          </div>
+          <div class="metrics-grid" id="evaluationMetricsGrid"></div>
+        </section>
+
+        <section class="panel chart-panel">
+          <div class="panel-header">
+            <h3>Performance overview</h3>
+          </div>
+          <div id="performanceChart" class="chart-box" aria-label="Performance chart"></div>
+        </section>
+
+        <section class="grid-two">
+          <div class="panel">
+            <div class="panel-header">
+              <h3>Step-by-step execution</h3>
+            </div>
+            <div id="stepsList" class="steps-list"></div>
+          </div>
+
+          <div class="panel">
+            <div class="panel-header">
+              <h3>Confusion matrix</h3>
+            </div>
+            <div id="matrixBox" class="matrix-box"></div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>

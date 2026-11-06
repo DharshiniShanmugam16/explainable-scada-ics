@@ -1,0 +1,65 @@
+{
+  "pipeline": "LSTM Autoencoder Anomaly Detection",
+  "stage": "training",
+  "status": "success",
+  "model_name": "lstm_autoencoder.keras",
+  "steps": [
+    {
+      "step": "data_loading",
+      "status": "success",
+      "detail": "Loaded 555 rows from data/processed/train_scaled.csv"
+    },
+    {
+      "step": "window_creation",
+      "status": "success",
+      "detail": "Built 526 windows of shape (30, 3)"
+    },
+    {
+      "step": "train_validation_split",
+      "status": "success",
+      "detail": "Train=473, Validation=53"
+    },
+    {
+      "step": "model_build",
+      "status": "success",
+      "detail": "LSTM autoencoder constructed with latent bottleneck"
+    },
+    {
+      "step": "model_training",
+      "status": "success",
+      "detail": "train_loss=0.031161, val_loss=0.030660"
+    },
+    {
+      "step": "threshold_selection",
+      "status": "success",
+      "detail": "threshold=0.037463"
+    },
+    {
+      "step": "save_model",
+      "status": "success",
+      "detail": "Saved lstm_autoencoder.keras and config.json in models/saved"
+    }
+  ],
+  "dataset": {
+    "source_file": "data/processed/train_scaled.csv",
+    "feature_columns": [
+      "pressure",
+      "flow_rate",
+      "temperature"
+    ],
+    "rows_loaded": 555,
+    "windows_created": 526,
+    "train_windows": 473,
+    "validation_windows": 53
+  },
+  "summary": {
+    "window_size": 30,
+    "epochs": 20,
+    "batch_size": 32,
+    "train_loss": 0.031161334365606308,
+    "val_loss": 0.03066018782556057,
+    "threshold": 0.037462782114744186,
+    "model_file": "lstm_autoencoder.keras",
+    "k_threshold": 3.0
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "pipeline": "LSTM Autoencoder Anomaly Detection",
+  "stage": "evaluation",
+  "status": "success",
+  "model_file": "models/saved/lstm_autoencoder.keras",
+  "steps": [
+    {
+      "step": "load_model_data",
+      "status": "success",
+      "detail": "Loaded model=models/saved/lstm_autoencoder.keras, rows=445, labels=445"
+    },
+    {
+      "step": "build_windows",
+      "status": "success",
+      "detail": "Windows=416, true_labels=416"
+    },
+    {
+      "step": "reconstruction_error",
+      "status": "success",
+      "detail": "Error stats mean=0.143629, std=0.032080"
+    },
+    {
+      "step": "classification",
+      "status": "success",
+      "detail": "threshold=0.037463; predicted_anomalies=416"
+    }
+  ],
+  "dataset": {
+    "source_file": "data/processed/test_scaled.csv",
+    "feature_columns": [
+      "pressure",
+      "flow_rate",
+      "temperature"
+    ],
+    "rows": 445,
+    "windows": 416,
+    "true_anomalies": 416,
+    "predicted_anomalies": 416
+  },
+  "summary": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0,
+    "roc_auc": null,
+    "confusion_matrix": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        416
+      ]
+    ],
+    "threshold": 0.037462782114744186
+  }
+}
