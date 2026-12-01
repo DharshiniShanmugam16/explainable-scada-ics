@@ -1,5 +1,6 @@
 const trainingReportUrl = '../reports/training_report.json';
 const evaluationReportUrl = '../reports/evaluation_report.json';
+const shapReportUrl = '../reports/shap_report.json';
 
 const metricLabels = {
   precision: 'Precision',
@@ -153,6 +154,44 @@ const renderReport = (training, evaluation) => {
   matrixBox.innerHTML = renderMatrix(evaluation?.summary?.confusion_matrix || []);
 };
 
+const renderShapReport = (report) => {
+  const featureList = document.getElementById('shapFeatureList');
+  const anomalyList = document.getElementById('shapAnomalyList');
+
+  if (!report) {
+    featureList.innerHTML = '<p>Run the SHAP module to generate feature impact.</p>';
+    anomalyList.innerHTML = '<p>No SHAP explanations available yet.</p>';
+    return;
+  }
+
+  const features = report.global_feature_importance || [];
+  featureList.innerHTML = features.length
+    ? features.map((item) => `
+        <div class="shap-feature-row">
+          <div class="shap-feature-label"><strong>${item.feature}</strong><span>${item.percentage.toFixed(1)}%</span></div>
+          <div class="shap-bar"><span style="width:${Math.max(item.percentage, 2)}%"></span></div>
+        </div>
+      `).join('')
+    : '<p>No feature impact was found.</p>';
+
+  const anomalies = report.explanations || [];
+  anomalyList.innerHTML = anomalies.length
+    ? anomalies.slice(0, 6).map((item) => `
+        <article class="shap-anomaly-card">
+          <div class="shap-anomaly-header">
+            <strong>Window ${item.window_index}</strong>
+            <span class="severity ${item.severity}">${item.severity}</span>
+          </div>
+          <p>${item.summary}</p>
+          <div class="shap-meta">
+            <span>Error ${item.reconstruction_error.toFixed(6)}</span>
+            ${item.attack_type && item.attack_type !== 'normal' ? `<span>${item.attack_type}</span>` : ''}
+          </div>
+        </article>
+      `).join('')
+    : '<p>No anomalous windows were found.</p>';
+};
+
 const loadJSON = async (url) => {
   const response = await fetch(url, { cache: 'no-store' });
   if (!response.ok) {
@@ -163,13 +202,16 @@ const loadJSON = async (url) => {
 
 const loadReports = async () => {
   try {
-    const [training, evaluation] = await Promise.all([
+    const [training, evaluation, shap] = await Promise.all([
       loadJSON(trainingReportUrl).catch(() => null),
       loadJSON(evaluationReportUrl).catch(() => null),
+      loadJSON(shapReportUrl).catch(() => null),
     ]);
     renderReport(training, evaluation);
+    renderShapReport(shap);
   } catch (error) {
     renderReport(null, null);
+    renderShapReport(null);
   }
 };
 

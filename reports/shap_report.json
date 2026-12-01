@@ -1,0 +1,702 @@
+{
+  "status": "success",
+  "threshold": 0.037462782114744186,
+  "anomaly_count": 24,
+  "global_feature_importance": [
+    {
+      "feature": "pressure",
+      "importance": 0.0005134020251031548,
+      "percentage": 43.35288196763473
+    },
+    {
+      "feature": "flow_rate",
+      "importance": 0.00044690836327468414,
+      "percentage": 37.737999805324776
+    },
+    {
+      "feature": "temperature",
+      "importance": 0.000223929278748414,
+      "percentage": 18.909118227040494
+    }
+  ],
+  "explanations": [
+    {
+      "window_index": 0,
+      "reconstruction_error": 0.15302608907222748,
+      "threshold": 0.037462782114744186,
+      "severity": "high",
+      "attack_type": "leak",
+      "top_features": [
+        {
+          "feature": "flow_rate",
+          "mean_absolute_shap": 0.0007702379597039895,
+          "signed_shap": 0.009071440209866565,
+          "latest_value": 0.5
+        },
+        {
+          "feature": "pressure",
+          "mean_absolute_shap": 0.0007490610173123563,
+          "signed_shap": -0.0005508411277542309,
+          "latest_value": 0.3435336947441101
+        },
+        {
+          "feature": "temperature",
+          "mean_absolute_shap": 0.0,
+          "signed_shap": 0.0,
+          "latest_value": 0.34317344427108765
+        }
+      ],
+      "summary": "Anomalous behavior (leak) is mainly driven by flow_rate readings, which are higher than normal."
+    },
+    {
+      "window_index": 1,
+      "reconstruction_error": 0.15429548919200897,
+      "threshold": 0.037462782114744186,
+      "severity": "high",
+      "attack_type": "leak",
+      "top_features": [
+        {
+          "feature": "flow_rate",
+          "mean_absolute_shap": 0.000617186764116791,
+          "signed_shap": 0.010364619082562181,
+          "latest_value": 0.9545454382896423
+        },
+        {
+          "feature": "pressure",
+          "mean_absolute_shap": 0.0006142317172149527,
+          "signed_shap": 0.009200164338351172,
+          "latest_value": 0.5701274871826172
+        },
+        {
+          "feature": "temperature",
+          "mean_absolute_shap": 0.00032582614063398426,
+          "signed_shap": -0.009774784219019528,
+          "latest_value": 0.6688191890716553
+        }
+      ],
+      "summary": "Anomalous behavior (leak) is mainly driven by flow_rate readings, which are higher than normal."
+    },
+    {
+      "window_index": 2,
+      "reconstruction_error": 0.15311385691165924,
+      "threshold": 0.037462782114744186,
+      "severity": "high",
+      "attack_type": "leak",
+      "top_features": [
+        {
+          "feature": "pressure",
+          "mean_absolute_shap": 0.0007373327615455912,
+          "signed_shap": 0.008957083216726187,
+          "latest_value": 0.5424407720565796
+        },
+        {
+          "feature": "temperature",
+          "mean_absolute_shap": 0.0006363480326194578,
+          "signed_shap": -0.006572768436160164,
+          "latest_value": 0.29059040546417236
+        },
+        {
+          "feature": "flow_rate",
+          "mean_absolute_shap": 0.0006223585180792804,
+          "signed_shap": 0.006224037239816882,
+          "latest_value": 0.548701286315918
+        }
+      ],
+      "summary": "Anomalous behavior (leak) is mainly driven by pressure readings, which are higher than normal."
+    },
+    {
+      "window_index": 3,
+      "reconstruction_error": 0.1491941511631012,
+      "threshold": 0.037462782114744186,
+      "severity": "high",
+      "attack_type": "blockage",
+      "top_features": [
+        {
+          "feature": "flow_rate",
+          "mean_absolute_shap": 0.001030231631247094,
+          "signed_shap": 0.007940389529102195,
+          "latest_value": 0.5097402334213257
+        },
+        {
+          "feature": "pressure",
+          "mean_absolute_shap": 0.00042743713796043525,
+          "signed_shap": 0.0006778260319941715,
+          "latest_value": 0.36939892172813416
+        },
+        {
+          "feature": "temperature",
+          "mean_absolute_shap": 0.0003167814488865379,
+          "signed_shap": -0.003929569289271512,
+          "latest_value": 0.4003690183162689
+        }
+      ],
+      "summary": "Anomalous behavior (blockage) is mainly driven by flow_rate readings, which are higher than normal."
+    },
+    {
+      "window_index": 4,
+      "reconstruction_error": 0.13295146822929382,
+      "threshold": 0.037462782114744186,
+      "severity": "high",
+      "attack_type": "leak",
+      "top_features": [
+        {
+          "feature": "flow_rate",
+          "mean_absolute_shap": 0.0002653610182570258,
+          "signed_shap": -0.007960830547710775,
+          "latest_value": 0.7175324559211731
+        },
+        {
+          "feature": "pressure",
+          "mean_absolute_shap": 6.039394506341063e-05,
+          "signed_shap": -0.001811818351902319,
+          "latest_value": 0.1559198498725891
+        },
+        {
+          "feature": "temperature",
+          "mean_absolute_shap": 5.938008878435382e-05,
+          "signed_shap": -0.0017814026635306146,
+          "latest_value": 0.3514760136604309
+        }
+      ],
+      "summary": "Anomalous behavior (leak) is mainly driven by flow_rate readings, which are lower than normal."
+    },
+    {
+      "window_index": 5,
+      "reconstruction_error": 0.1427396535873413,
+      "threshold": 0.037462782114744186,
+      "severity": "high",
+      "attack_type": "degradation",
+      "top_features": [
+        {
+          "feature": "flow_rate",
+          "mean_absolute_shap": 0.0008365991352715423,
+          "signed_shap": -0.003923857904765721,
+          "latest_value": 0.7467532753944397
+        },
+        {
+          "feature": "temperature",
+          "mean_absolute_shap": 0.0003718336233709385,
+          "signed_shap": -0.005318084693793047,
+          "latest_value": 0.45479705929756165
+        },
+        {
+          "feature": "pressure",
+          "mean_absolute_shap": 0.00035410004340090666,
+          "signed_shap": 0.007476076393462544,
+          "latest_value": 1.500910758972168
+        }
+      ],
+      "summary": "Anomalous behavior (degradation) is mainly driven by flow_rate readings, which are lower than normal."
+    },
+    {
+      "window_index": 6,
+      "reconstruction_error": 0.1462184339761734,
+      "threshold": 0.037462782114744186,
+      "severity": "high",
+      "attack_type": "leak",
+      "top_features": [
+        {
+          "feature": "pressure",
+          "mean_absolute_shap": 0.0007473833294977048,
+          "signed_shap": 0.000729627361892413,
+          "latest_value": -0.23715847730636597
+        },
+        {
+          "feature": "flow_rate",
+          "mean_absolute_shap": 0.00016573620164795356,
+          "signed_shap": -0.0009245381409804022,
+          "latest_value": 0.12337662279605865
+        },
+        {
+          "feature": "temperature",
+          "mean_absolute_shap": 6.359565554358134e-05,
+          "signed_shap": 0.00190786966630744,
+          "latest_value": 0.3560885488986969
+        }
+      ],
+      "summary": "Anomalous behavior (leak) is mainly driven by pressure readings, which are higher than normal."
+    },
+    {
+      "window_index": 7,
+      "reconstruction_error": 0.13050563633441925,
+      "threshold": 0.037462782114744186,
+      "severity": "high",
+      "attack_type": "surge",
+      "top_features": [
+        {
+          "feature": "pressure",
+          "mean_absolute_shap": 0.0006701906575196229,
+          "signed_shap": -0.020105719725588687,
+          "latest_value": 0.6134790778160095
+        },
+        {
+          "feature": "temperature",
+          "mean_absolute_shap": 0.00045805949043252833,
+          "signed_shap": -0.0001430332408845613,
+          "latest_value": 0.43450185656547546
+        },
+        {
+          "feature": "flow_rate",
+          "mean_absolute_shap": 0.0003843567552878822,
+          "signed_shap": 0.006248899310777358,
+          "latest_value": 0.5941558480262756
+        }
+      ],
+      "summary": "Anomalous behavior (surge) is mainly driven by pressure readings, which are lower than normal."
+    },
+    {
+      "window_index": 8,
+      "reconstruction_error": 0.12960806488990784,
+      "threshold": 0.037462782114744186,
+      "severity": "high",
+      "attack_type": "surge",
+      "top_features": [
+        {
+          "feature": "pressure",
+          "mean_absolute_shap": 0.0010619221591143492,
+          "signed_shap": 0.003459310265139891,
+          "latest_value": 0.7336976528167725
+        },
+        {
+          "feature": "flow_rate",
+          "mean_absolute_shap": 0.0003719846405288495,
+          "signed_shap": -0.011159539215865485,
+          "latest_value": 0.3571428656578064
+        },
+        {
+          "feature": "temperature",
+          "mean_absolute_shap": 0.00023990703502143023,
+          "signed_shap": -0.007197211050642907,
+          "latest_value": 0.32195571064949036
+        }
+      ],
+      "summary": "Anomalous behavior (surge) is mainly driven by pressure readings, which are higher than normal."
+    },
+    {
+      "window_index": 9,
+      "reconstruction_error": 0.12915578484535217,
+      "threshold": 0.037462782114744186,
+      "severity": "high",
+      "attack_type": "surge",
+      "top_features": [
+        {
+          "feature": "flow_rate",
+          "mean_absolute_shap": 0.0007332739655059067,
+          "signed_shap": -0.008175068698343606,
+          "latest_value": 0.75
+        },
+        {
+          "feature": "pressure",
+          "mean_absolute_shap": 0.000712416598622417,
+          "signed_shap": -0.003135012089471676,
+          "latest_value": 0.39489981532096863
+        },
+        {
+          "feature": "temperature",
+          "mean_absolute_shap": 0.0001346546419369627,
+          "signed_shap": -0.004039639258108881,
+          "latest_value": 0.21678966283798218
+        }
+      ],
+      "summary": "Anomalous behavior (surge) is mainly driven by flow_rate readings, which are lower than normal."
+    },
+    {
+      "window_index": 10,
+      "reconstruction_error": 0.13536138832569122,
+      "threshold": 0.037462782114744186,
+      "severity": "high",
+      "attack_type": "surge",
+      "top_features": [
+        {
+          "feature": "flow_rate",
+          "mean_absolute_shap": 0.0009479330539112989,
+          "signed_shap": 0.003057699345264661,
+          "latest_value": 0.7694805264472961
+        },
+        {
+          "feature": "pressure",
+          "mean_absolute_shap": 0.000550406586802997,
+          "signed_shap": -0.006119182627493393,
+          "latest_value": 1.1868852376937866
+        },
+        {
+          "feature": "temperature",
+          "mean_absolute_shap": 0.000202754442778546,
+          "signed_shap": -0.0060826332833563805,
+          "latest_value": 0.5618081092834473
+        }
+      ],
+      "summary": "Anomalous behavior (surge) is mainly driven by flow_rate readings, which are higher than normal."
+    },
+    {
+      "window_index": 11,
+      "reconstruction_error": 0.13178348541259766,
+      "threshold": 0.037462782114744186,
+      "severity": "high",
+      "attack_type": "surge",
+      "top_features": [
+        {
+          "feature": "pressure",
+          "mean_absolute_shap": 0.0006482499703058922,
+          "signed_shap": 0.005669977941493795,
+          "latest_value": 0.6706739664077759
+        },
+        {
+          "feature": "flow_rate",
+          "mean_absolute_shap": 0.0005378468168465089,
+          "signed_shap": -0.016135404505395266,
+          "latest_value": 0.2857142984867096
+        },
+        {
+          "feature": "temperature",
+          "mean_absolute_shap": 9.745950443263283e-05,
+          "signed_shap": -0.002256592914777212,
+          "latest_value": 0.6835793256759644
+        }
+      ],
+      "summary": "Anomalous behavior (surge) is mainly driven by pressure readings, which are higher than normal."
+    },
+    {
+      "window_index": 12,
+      "reconstruction_error": 0.13120697438716888,
+      "threshold": 0.037462782114744186,
+      "severity": "high",
+      "attack_type": "blockage",
+      "top_features": [
+        {
+          "feature": "pressure",
+          "mean_absolute_shap": 0.0007312077615728816,
+          "signed_shap": -0.018746205870791996,
+          "latest_value": 0.800000011920929
+        },
+        {
+          "feature": "temperature",
+          "mean_absolute_shap": 0.0004735805152176981,
+          "signed_shap": 0.014207415456530944,
+          "latest_value": 0.5396679043769836
+        },
+        {
+          "feature": "flow_rate",
+          "mean_absolute_shap": 0.0002919913363282134,
+          "signed_shap": -0.008759740089846401,
+          "latest_value": 0.1428571492433548
+        }
+      ],
+      "summary": "Anomalous behavior (blockage) is mainly driven by pressure readings, which are lower than normal."
+    },
+    {
+      "window_index": 13,
+      "reconstruction_error": 0.11715030670166016,
+      "threshold": 0.037462782114744186,
+      "severity": "high",
+      "attack_type": "degradation",
+      "top_features": [
+        {
+          "feature": "pressure",
+          "mean_absolute_shap": 0.0004642046256303214,
+          "signed_shap": -0.013926138768909642,
+          "latest_value": 0.45719489455223083
+        },
+        {
+          "feature": "temperature",
+          "mean_absolute_shap": 0.000259364727161847,
+          "signed_shap": -0.00778094181485541,
+          "latest_value": 0.6752767562866211
+        },
+        {
+          "feature": "flow_rate",
+          "mean_absolute_shap": 0.00018827058686170437,
+          "signed_shap": -0.005648117605851131,
+          "latest_value": 0.48701298236846924
+        }
+      ],
+      "summary": "Anomalous behavior (degradation) is mainly driven by pressure readings, which are lower than normal."
+    },
+    {
+      "window_index": 14,
+      "reconstruction_error": 0.1192191019654274,
+      "threshold": 0.037462782114744186,
+      "severity": "high",
+      "attack_type": "degradation",
+      "top_features": [
+        {
+          "feature": "pressure",
+          "mean_absolute_shap": 0.00040041374906102216,
+          "signed_shap": -0.011166480992854078,
+          "latest_value": 0.1948998123407364
+        },
+        {
+          "feature": "flow_rate",
+          "mean_absolute_shap": 0.00035233030308053163,
+          "signed_shap": -0.010569909092415949,
+          "latest_value": 0.1461038887500763
+        },
+        {
+          "feature": "temperature",
+          "mean_absolute_shap": 0.00011833376135263057,
+          "signed_shap": -0.0035500128405789168,
+          "latest_value": 0.5590406060218811
+        }
+      ],
+      "summary": "Anomalous behavior (degradation) is mainly driven by pressure readings, which are lower than normal."
+    },
+    {
+      "window_index": 15,
+      "reconstruction_error": 0.13038970530033112,
+      "threshold": 0.037462782114744186,
+      "severity": "high",
+      "attack_type": "degradation",
+      "top_features": [
+        {
+          "feature": "pressure",
+          "mean_absolute_shap": 0.0002096258030086285,
+          "signed_shap": -0.006288774090258855,
+          "latest_value": 1.3865209817886353
+        },
+        {
+          "feature": "flow_rate",
+          "mean_absolute_shap": 0.0001566042350266729,
+          "signed_shap": -0.004698127050800187,
+          "latest_value": 0.9058441519737244
+        },
+        {
+          "feature": "temperature",
+          "mean_absolute_shap": 0.000104296614996206,
+          "signed_shap": -0.00312889844988618,
+          "latest_value": 0.6346863508224487
+        }
+      ],
+      "summary": "Anomalous behavior (degradation) is mainly driven by pressure readings, which are lower than normal."
+    },
+    {
+      "window_index": 16,
+      "reconstruction_error": 0.1289052814245224,
+      "threshold": 0.037462782114744186,
+      "severity": "high",
+      "attack_type": "leak",
+      "top_features": [
+        {
+          "feature": "flow_rate",
+          "mean_absolute_shap": 0.00033022828442298593,
+          "signed_shap": -0.009906848532689578,
+          "latest_value": 0.4253246784210205
+        },
+        {
+          "feature": "pressure",
+          "mean_absolute_shap": 0.00012710512215305186,
+          "signed_shap": -0.003813153664591556,
+          "latest_value": 0.47650274634361267
+        },
+        {
+          "feature": "temperature",
+          "mean_absolute_shap": 6.267404231576002e-05,
+          "signed_shap": -0.0018802212694728007,
+          "latest_value": 0.3560885488986969
+        }
+      ],
+      "summary": "Anomalous behavior (leak) is mainly driven by flow_rate readings, which are lower than normal."
+    },
+    {
+      "window_index": 17,
+      "reconstruction_error": 0.12076716870069504,
+      "threshold": 0.037462782114744186,
+      "severity": "high",
+      "attack_type": "leak",
+      "top_features": [
+        {
+          "feature": "pressure",
+          "mean_absolute_shap": 0.0004988549105490275,
+          "signed_shap": -0.014965647316470826,
+          "latest_value": 0.21238616108894348
+        },
+        {
+          "feature": "flow_rate",
+          "mean_absolute_shap": 0.0002140014314124715,
+          "signed_shap": -0.006420042942374145,
+          "latest_value": 0.5974025726318359
+        },
+        {
+          "feature": "temperature",
+          "mean_absolute_shap": 7.842177941056426e-05,
+          "signed_shap": -0.002352653382316928,
+          "latest_value": 0.5636531114578247
+        }
+      ],
+      "summary": "Anomalous behavior (leak) is mainly driven by pressure readings, which are lower than normal."
+    },
+    {
+      "window_index": 18,
+      "reconstruction_error": 0.11744903028011322,
+      "threshold": 0.037462782114744186,
+      "severity": "high",
+      "attack_type": "degradation",
+      "top_features": [
+        {
+          "feature": "flow_rate",
+          "mean_absolute_shap": 0.0004098757680432177,
+          "signed_shap": -0.01229627304129653,
+          "latest_value": 0.0714285746216774
+        },
+        {
+          "feature": "pressure",
+          "mean_absolute_shap": 0.00032794117620059816,
+          "signed_shap": -0.009838235286017944,
+          "latest_value": 0.208378866314888
+        },
+        {
+          "feature": "temperature",
+          "mean_absolute_shap": 0.00016406603950032796,
+          "signed_shap": -0.004921981185009839,
+          "latest_value": 0.5525830388069153
+        }
+      ],
+      "summary": "Anomalous behavior (degradation) is mainly driven by flow_rate readings, which are lower than normal."
+    },
+    {
+      "window_index": 19,
+      "reconstruction_error": 0.11664816737174988,
+      "threshold": 0.037462782114744186,
+      "severity": "high",
+      "attack_type": "surge",
+      "top_features": [
+        {
+          "feature": "pressure",
+          "mean_absolute_shap": 0.00043382092958336164,
+          "signed_shap": -0.01301462788750085,
+          "latest_value": 0.4688524603843689
+        },
+        {
+          "feature": "flow_rate",
+          "mean_absolute_shap": 0.0002953114742901135,
+          "signed_shap": -0.008859344228703405,
+          "latest_value": 0.6720778942108154
+        },
+        {
+          "feature": "temperature",
+          "mean_absolute_shap": 0.00019944551344407355,
+          "signed_shap": -0.005983365403322206,
+          "latest_value": 0.589483380317688
+        }
+      ],
+      "summary": "Anomalous behavior (surge) is mainly driven by pressure readings, which are lower than normal."
+    },
+    {
+      "window_index": 20,
+      "reconstruction_error": 0.11838069558143616,
+      "threshold": 0.037462782114744186,
+      "severity": "high",
+      "attack_type": "surge",
+      "top_features": [
+        {
+          "feature": "pressure",
+          "mean_absolute_shap": 0.0006959886605133972,
+          "signed_shap": -0.006308040368932561,
+          "latest_value": -0.05391621217131615
+        },
+        {
+          "feature": "flow_rate",
+          "mean_absolute_shap": 0.0004907146106446127,
+          "signed_shap": -0.014721438319338382,
+          "latest_value": 0.23701298236846924
+        },
+        {
+          "feature": "temperature",
+          "mean_absolute_shap": 0.00016984509911036768,
+          "signed_shap": -0.005095352973311031,
+          "latest_value": 0.5793358087539673
+        }
+      ],
+      "summary": "Anomalous behavior (surge) is mainly driven by pressure readings, which are lower than normal."
+    },
+    {
+      "window_index": 21,
+      "reconstruction_error": 0.12069285660982132,
+      "threshold": 0.037462782114744186,
+      "severity": "high",
+      "attack_type": "surge",
+      "top_features": [
+        {
+          "feature": "temperature",
+          "mean_absolute_shap": 0.000347408679877821,
+          "signed_shap": -0.01042226039633463,
+          "latest_value": 0.41236162185668945
+        },
+        {
+          "feature": "flow_rate",
+          "mean_absolute_shap": 0.00022925161089049287,
+          "signed_shap": -0.006877548326714786,
+          "latest_value": -0.016233766451478004
+        },
+        {
+          "feature": "pressure",
+          "mean_absolute_shap": 0.00021709490029953992,
+          "signed_shap": -0.006512847008986198,
+          "latest_value": -0.21384334564208984
+        }
+      ],
+      "summary": "Anomalous behavior (surge) is mainly driven by temperature readings, which are lower than normal."
+    },
+    {
+      "window_index": 22,
+      "reconstruction_error": 0.12397643178701401,
+      "threshold": 0.037462782114744186,
+      "severity": "high",
+      "attack_type": "surge",
+      "top_features": [
+        {
+          "feature": "pressure",
+          "mean_absolute_shap": 0.0004033515753264339,
+          "signed_shap": -0.012100547259793017,
+          "latest_value": 0.26265937089920044
+        },
+        {
+          "feature": "flow_rate",
+          "mean_absolute_shap": 0.00021157524305684213,
+          "signed_shap": -0.0063472572917052635,
+          "latest_value": 0.44805195927619934
+        },
+        {
+          "feature": "temperature",
+          "mean_absolute_shap": 6.93756184254682e-05,
+          "signed_shap": -0.002081268552764046,
+          "latest_value": 0.033210333436727524
+        }
+      ],
+      "summary": "Anomalous behavior (surge) is mainly driven by pressure readings, which are lower than normal."
+    },
+    {
+      "window_index": 23,
+      "reconstruction_error": 0.10933521389961243,
+      "threshold": 0.037462782114744186,
+      "severity": "high",
+      "attack_type": "degradation",
+      "top_features": [
+        {
+          "feature": "pressure",
+          "mean_absolute_shap": 0.0004789134642168104,
+          "signed_shap": -0.014367403926504313,
+          "latest_value": 0.2845173180103302
+        },
+        {
+          "feature": "temperature",
+          "mean_absolute_shap": 0.0004208901947082181,
+          "signed_shap": -0.012626705841246543,
+          "latest_value": 0.4741697311401367
+        },
+        {
+          "feature": "flow_rate",
+          "mean_absolute_shap": 0.0002725393741304351,
+          "signed_shap": -0.008176181223913052,
+          "latest_value": 0.41558441519737244
+        }
+      ],
+      "summary": "Anomalous behavior (degradation) is mainly driven by pressure readings, which are lower than normal."
+    }
+  ],
+  "model": "models/saved/lstm_autoencoder.keras",
+  "feature_columns": [
+    "pressure",
+    "flow_rate",
+    "temperature"
+  ]
+}
